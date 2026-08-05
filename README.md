@@ -1,6 +1,7 @@
 # 🎓 EduMaster
 <img width="1920" height="1080" alt="Screenshot (91)" src="https://github.com/user-attachments/assets/bb00cbb9-9369-4ca1-a7a9-4b8963b5c425" />````markdown
-![Uploading Screenshot (94).png…]()
+<img width="1920" height="1080" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/4af2c0c0-5cff-47d4-9e65-5a9955fcc79a" />
+
 <img width="1920" height="1080" alt="Screenshot (93)" src="https://github.com/user-attachments/assets/0930e338-2944-4e40-9162-1e9381d60703" />
 <img width="1920" height="1080" alt="Screenshot (92)" src="https://github.com/user-attachments/assets/3730a087-4238-4de6-af9a-100bf8beba20" />
 
