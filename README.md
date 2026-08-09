@@ -4,7 +4,7 @@
 <img width="1920" height="908" alt="Screenshot (92)" src="https://github.com/user-attachments/assets/05a32343-f63b-4652-a88c-1acb8889a4ff" />
 <img width="1920" height="899" alt="Screenshot (93)" src="https://github.com/user-attachments/assets/da33a9a4-672d-47d4-ab95-83f9b443ad8a" />
 
-![Uploading Screenshot (94).png…]()
+<img width="1920" height="905" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/d6226a26-983e-428e-a3fd-cef4f87779d9" />
 
 
 > An AI-powered educational platform that helps students learn smarter through personalized study planning, AI assistance, exam preparation, analytics, and knowledge visualization.
